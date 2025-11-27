@@ -1,0 +1,19 @@
+<h1>Hello from Rails!</h1>
+<p>
+  It is now <%= @time %>
+
+  Time in one hour: <%= 1.hour .from_now .localtime %>
+
+  <% @files = Dir.glob('*') %>>
+
+  <% @files.each do |file| %>
+    <ul>
+      file name is: <%= file %>
+    </ul>
+  <% end %>
+</p>
+
+<p>
+  Time to say
+  <%= link_to "Goodbye", say_goodbye_path %>!
+</p>
